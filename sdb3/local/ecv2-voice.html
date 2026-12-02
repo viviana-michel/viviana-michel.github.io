@@ -1,0 +1,27 @@
+<html>
+  <head><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1"></head>
+  <body>
+    <script type='text/javascript'>
+	function initEmbeddedMessaging() {
+		try {
+			embeddedservice_bootstrap.settings.language = 'en'; // For example, enter 'en' or 'en-US'
+			embeddedservice_bootstrap.settings.devMode = true; 
+			// embeddedservice_bootstrap.settings.disableAiAvatar = true; 
+			// embeddedservice_bootstrap.settings.disableServiceRepAvatar = true;
+      
+			embeddedservice_bootstrap.init(
+				'00DoB000001lT7d',
+				'ECV2VoiceBlitz1_Channel',
+				'https://orgfarm-e5c485f53f.my.site-com.d09w9glnx8550m1qbod65wjsk.wa.crm.dev:6101/ESWECv211795494775948',
+				{
+					scrt2URL: 'https://orgfarm-2f7de4f9d8.test2.my.pc-rnd.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://orgfarm-e5c485f53f.my.site-com.d09w9glnx8550m1qbod65wjsk.wa.crm.dev:6101/ESWECv211795494775948/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+  </body>
+</html>
